@@ -9,10 +9,12 @@ Daily DSA Practice
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/JallaSK/DSA_GRIND/tree/main/Java/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/JallaSK/DSA_GRIND/tree/main/JavaScript/0088-merge-sorted-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0027-remove-element](https://github.com/JallaSK/DSA_GRIND/tree/main/Java/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/JallaSK/DSA_GRIND/tree/main/JavaScript/0088-merge-sorted-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
