@@ -6,4 +6,16 @@ Daily DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0620-not-boring-movies](https://github.com/JallaSK/DSA_GRIND/tree/main/MySQL/0620-not-boring-movies/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/JallaSK/DSA_GRIND/tree/main/JavaScript/0088-merge-sorted-array/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/JallaSK/DSA_GRIND/tree/main/JavaScript/0088-merge-sorted-array/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/JallaSK/DSA_GRIND/tree/main/JavaScript/0088-merge-sorted-array/) | Easy |
 <!---LeetCode Topics End-->
