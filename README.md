@@ -5,6 +5,7 @@ Daily DSA Practice
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0550-game-play-analysis-iv](https://github.com/JallaSK/DSA_GRIND/tree/main/MySQL/0550-game-play-analysis-iv/) | Medium |
 | [0620-not-boring-movies](https://github.com/JallaSK/DSA_GRIND/tree/main/MySQL/0620-not-boring-movies/) | Easy |
 | [1075-project-employees-i](https://github.com/JallaSK/DSA_GRIND/tree/main/MySQL/1075-project-employees-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/JallaSK/DSA_GRIND/tree/main/MySQL/1193-monthly-transactions-i/) | Medium |
